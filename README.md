@@ -34,3 +34,23 @@
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**byt-solution**: Company website for BYT Solution (Build Your Tech).
+
+**What it does**
+
+- **Services**: Ten services, each with its own tech stack
+- **Who they serve**: Startups, growing businesses and enterprises
+- **Mission**: Business goals turned into working software
+- **Built to grow**: Pages ready for more services and work
+
+**Built with:** Next.js, TypeScript, Tailwind CSS, Framer Motion
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=byt-solution)
+
+</details>
